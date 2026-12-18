@@ -190,11 +190,11 @@ npm run build
 
 ## 🌐 Browser Support
 
-- Google Chrome
-- Microsoft Edge
-- Mozilla Firefox
-- Safari
-- Other modern browsers with ES module support
+- 🌐 Google Chrome
+- 🔷 Microsoft Edge
+- 🦊 Mozilla Firefox
+- 🧭 Safari
+- ⚙️ Other modern browsers with ES module support
 
 ## 🔍 Troubleshooting
 
