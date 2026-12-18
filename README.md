@@ -198,32 +198,71 @@ npm run build
 
 ## 🔍 Troubleshooting
 
-### Dependencies Cannot Be Installed
+> 💡 **Quick tip:** Check the terminal and browser console first. Most setup issues are related to dependencies, ports, asset paths, or lint/build diagnostics.
 
-- Confirm that Node.js and npm are installed.
-- Run `npm ci` from the project directory.
-- Delete `node_modules/` and retry if a previous installation is damaged.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 Dependencies Cannot Be Installed</h3>
+      <p><strong>Symptoms:</strong> npm reports missing packages or exits with installation errors.</p>
+      <p><strong>Try this:</strong></p>
 
-### Port 5173 Is Already in Use
+```bash
+node --version
+npm --version
+npm ci
+```
+
+      <p>Also confirm that the terminal is inside the project directory and that an interrupted <code>node_modules</code> folder is removed before retrying.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚪 Port 5173 Is Already in Use</h3>
+      <p><strong>Symptoms:</strong> Vite cannot start on the default local address.</p>
+      <p><strong>Try this:</strong></p>
 
 ```bash
 npm run dev -- --port 3000
 ```
 
-### Images Do Not Load
-
-- Confirm that imported asset paths match the files in `src/assets/`.
-- Check capitalization in file and directory names.
-- Restart Vite after moving or renaming assets.
-
-### Build or Lint Errors
-
-Run each command separately to locate the issue:
+      <p>Then open <code>http://localhost:3000</code>, or use the alternate URL printed in the terminal.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖼️ Images Do Not Load</h3>
+      <p><strong>Symptoms:</strong> Blank image areas or broken asset icons appear in the page.</p>
+      <p><strong>Check these items:</strong></p>
+      <ul>
+        <li>Imported asset paths match files in <code>src/assets/</code>.</li>
+        <li>File and directory capitalization is exact.</li>
+        <li>Vite is restarted after moving or renaming assets.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧹 Build or Lint Errors</h3>
+      <p><strong>Symptoms:</strong> Validation or production output reports a failure.</p>
+      <p><strong>Run the checks separately:</strong></p>
 
 ```bash
 npm run lint
 npm run build
 ```
+
+      <p>Use the reported file and line number to fix the exact issue, then repeat the checks.</p>
+    </td>
+  </tr>
+</table>
+
+### ✅ Setup Health Checklist
+
+| Check | Expected Result |
+| :--- | :--- |
+| 🟢 Node.js | Installed and available in the terminal |
+| 🟢 npm | Installed with Node.js |
+| 🟢 Dependencies | `node_modules/` is created successfully |
+| 🟢 Development Server | Vite prints a local URL |
+| 🟢 Browser Page | Logo, hero, cards, and footer are visible |
+| 🟢 Validation | Lint and build commands finish successfully |
 
 ## 📁 Project Structure
 
