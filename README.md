@@ -56,10 +56,37 @@ The project is primarily a static UI implementation. Navigation links, search, a
 
 ### 📦 Prerequisites
 
-- Node.js 18 or newer
-- npm
+- Node.js 20.19 or newer (recommended for the installed Vite version)
+- npm, included with Node.js
+- A modern browser such as Chrome, Edge, or Firefox
+- A terminal: PowerShell, Command Prompt, or Visual Studio Code's integrated terminal
+
+Check that Node.js and npm are available:
+
+```bash
+node --version
+npm --version
+```
+
+### 📂 Open the Project
+
+From the project folder:
+
+```bash
+cd D:\gaming-website
+```
+
+If the project is opened in Visual Studio Code, the integrated terminal should open directly in the project directory.
 
 ### 🔧 Installation
+
+Install the exact dependency versions recorded in `package-lock.json`:
+
+```bash
+npm ci
+```
+
+Use `npm install` instead when adding or updating dependencies:
 
 ```bash
 npm install
@@ -67,11 +94,36 @@ npm install
 
 ### 🌐 Run Locally
 
+Start the Vite development server:
+
 ```bash
 npm run dev
 ```
 
-Open the local URL shown in the terminal, usually `http://localhost:5173`.
+Vite will print a local address in the terminal. Open that address in a browser, usually:
+
+```text
+http://localhost:5173
+```
+
+The development server supports hot module replacement, so saved source changes appear in the browser automatically. Press `Ctrl+C` in the terminal to stop the server.
+
+If port `5173` is already in use, Vite will choose the next available port or accept an alternate port:
+
+```bash
+npm run dev -- --port 3000
+```
+
+### ✅ Verify the Development Setup
+
+After opening the page, confirm that:
+
+- The navbar and logo are visible
+- The hero banner and character artwork load
+- The trending game cards are rendered
+- Recommended articles and the latest-news section display correctly
+- The footer appears at the bottom of the page
+- Browser developer tools show no missing asset or JavaScript errors
 
 ## 📜 Available Scripts
 
