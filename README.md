@@ -206,25 +206,14 @@ npm run build
       <h3>📦 Dependencies Cannot Be Installed</h3>
       <p><strong>Symptoms:</strong> npm reports missing packages or exits with installation errors.</p>
       <p><strong>Try this:</strong></p>
-
-```bash
-node --version
-npm --version
-npm ci
-```
-
-      <p>Also confirm that the terminal is inside the project directory and that an interrupted <code>node_modules</code> folder is removed before retrying.</p>
+      <p>Confirm that Node.js and npm are installed, open the terminal inside the project folder, and reinstall the dependencies using the package lock file.</p>
+      <p>Also remove an interrupted <code>node_modules</code> folder before retrying.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🚪 Port 5173 Is Already in Use</h3>
       <p><strong>Symptoms:</strong> Vite cannot start on the default local address.</p>
       <p><strong>Try this:</strong></p>
-
-```bash
-npm run dev -- --port 3000
-```
-
-      <p>Then open <code>http://localhost:3000</code>, or use the alternate URL printed in the terminal.</p>
+      <p>Start the development server with port 3000 instead. Open <code>http://localhost:3000</code>, or use the alternate URL printed in the terminal.</p>
     </td>
   </tr>
   <tr>
@@ -242,13 +231,7 @@ npm run dev -- --port 3000
       <h3>🧹 Build or Lint Errors</h3>
       <p><strong>Symptoms:</strong> Validation or production output reports a failure.</p>
       <p><strong>Run the checks separately:</strong></p>
-
-```bash
-npm run lint
-npm run build
-```
-
-      <p>Use the reported file and line number to fix the exact issue, then repeat the checks.</p>
+      <p>Run the lint check, then run the production build. Use the reported file and line number to fix the exact issue, then repeat both checks.</p>
     </td>
   </tr>
 </table>
