@@ -1,85 +1,95 @@
 # 🎮 Gaming Website
 
-## 📑 Table of Contents
+<p align="center">
+<img src="public/Hero.png" alt="Gaming website hero page screenshot" />
+</p>
 
-- [Summary](#-summary)
-- [Page Overview](#-page-overview)
-- [What the Interface Demonstrates](#-what-the-interface-demonstrates)
-- [Features](#-features)
-- [Tech Stack](#️-tech-stack)
-- [Getting Started](#️-getting-started)
-- [Available Scripts](#-available-scripts)
-- [Project Structure](#-project-structure)
-- [Customization](#-customization)
-- [Production Build](#️-production-build)
-- [Browser Support](#-browser-support)
-- [Troubleshooting](#-troubleshooting)
-- [Project Status](#-project-status)
-- [Future Improvements](#-future-improvements)
-- [Contributing](#-contributing)
+<div align="center">
 
-## 📋 Summary
+  <img src="https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/-CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/-ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
 
-Gaming Website is a responsive, frontend-only gaming discovery and news landing page built with React, Vite, Tailwind CSS, and React Icons. It presents a polished dark-blue gaming interface designed around browsing popular games, discovering featured articles, and catching up on recent releases.
+</div>
 
-The page is composed of modular React components that each own a clear section of the experience: a branded navigation bar, promotional hero, trending game cards, a desktop-focused recommended articles grid, a latest-news and newsletter area, and a footer. Game covers and character artwork are stored locally, so the main visual experience works without external image services.
+---
 
-The project is primarily a static UI implementation. Navigation links, search, account buttons, article controls, and the newsletter form are intentionally visual at this stage and can be connected to routes, authentication, a search service, or a form backend in a future iteration.
+## 📖 Overview
 
-![Gaming Website preview](./public/Hero.png)
+> **Gaming Website** is a modern, responsive gaming discovery landing page featuring a promotional hero, popular game cards, gaming news, recommended articles, and a newsletter panel.
 
-## 🧩 Page Overview
+Built with **React 18**, **Vite 8**, and **Tailwind CSS 3**, the application provides a polished gaming experience entirely on the client. It uses local artwork and reusable React components without requiring a backend, authentication provider, or external API.
 
-| Section | Component | Purpose |
-| --- | --- | --- |
-| Navigation | `Navbar` | Displays the logo, Explore and Release links, game search field, Login, and Sign Up actions |
-| Hero | `Hero` | Uses a full-width cover image and character artwork to promote game discovery |
-| Trending Games | `TrendingGames` | Shows six game cards with cover images, titles, and follower counts |
-| Recommended Articles | `RecommendedArticles` | Presents a larger featured article alongside two smaller article panels on desktop |
-| What's New | `WhatsNew` | Lists recent game news cards with platform indicators and a newsletter panel |
-| Footer | `Footer` | Shows the closing call-to-action and project credit |
+### 🔍 What You Can Do
 
-## ✨ What the Interface Demonstrates
+| Feature | Details |
+| :--- | :--- |
+| **Discover Games** | Explore a large hero banner and enter the gaming discovery page |
+| **Browse Trending Games** | View six popular game cards with cover artwork and follower counts |
+| **Read Featured Articles** | Browse recommended gaming articles in a desktop article grid |
+| **Catch Up on News** | Review recent releases and news cards in the What's New section |
+| **Explore Platform News** | View Android, Apple, and other platform indicators |
+| **Use It on Any Screen** | Browse a responsive layout optimized for desktop and mobile devices |
 
-- Responsive layout changes across mobile and desktop breakpoints
-- Component-based JSX structure with data-driven game cards
-- Tailwind utility classes for spacing, typography, gradients, overlays, grids, and responsiveness
-- Reusable assets from the local `src/assets` directory
-- Inline React style objects for dynamic background images
-- Icon usage through `react-icons`
-- Static newsletter, search, login, sign-up, and "View All" UI patterns
+### 🧭 How It Works
 
-## 🚀 Features
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>🎮 1. Discover</h3>
+      <p>Enter the page and view the headline, promotional artwork, and hero call-to-action.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🕹️ 2. Explore</h3>
+      <p>Browse trending game cards and featured articles from the same dark gaming interface.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>📰 3. Stay Updated</h3>
+      <p>Review the latest news and explore the newsletter signup panel.</p>
+    </td>
+  </tr>
+</table>
 
-- Responsive navigation with search, login, and sign-up controls
-- Promotional hero banner with a game-character artwork
-- Trending games card section with follower counts
-- Recommended articles and news cards
-- "What's New" section with platform icons
-- Newsletter subscription form
-- Tailwind CSS utility-based styling
-- Built with reusable React components
+> ⚡ **Built for a smooth experience** — React renders modular page sections, Tailwind CSS creates the responsive layout, and React Icons supplies the interface graphics.
+
+## ✨ Features
+
+- 📱 Responsive navigation and page sections
+- 🔍 Search field for discovering games
+- 🔐 Login and sign-up interface controls
+- 🖼️ Full-width gaming hero with character artwork
+- 🔥 Trending games with cover images and follower counts
+- 📰 Recommended article cards and featured news panels
+- 🆕 What's New section with platform indicators
+- 💌 Newsletter subscription form
+- 🎨 Tailwind CSS gradients, spacing, typography, breakpoints, and shadows
+- 🖥️ Local game, logo, and character assets
+- 🧩 Reusable React components for every major page section
+- 🌙 Consistent dark-blue gaming visual theme
 
 ## 🛠️ Tech Stack
 
-- React 18
-- Vite
-- Tailwind CSS
-- PostCSS
-- Autoprefixer
-- React Icons
-- JavaScript and JSX
+- ⚛️ React 18
+- ⚡ Vite
+- 🎨 Tailwind CSS 3
+- 🧰 PostCSS
+- 🎯 React Icons
+- 🧹 ESLint
+- 🟨 JavaScript and JSX
 
-## ▶️ Getting Started
+## 🚀 Getting Started
 
-### 📦 Prerequisites
+### 📋 Prerequisites
 
-- Node.js 20.19 or newer (recommended for the installed Vite version)
-- npm, included with Node.js
-- A modern browser such as Chrome, Edge, or Firefox
-- A terminal: PowerShell, Command Prompt, or Visual Studio Code's integrated terminal
+- Node.js 18 or newer
+- npm
+- A modern browser such as Chrome, Edge, Firefox, or Safari
+- Visual Studio Code or another code editor
 
-Check that Node.js and npm are available:
+Check the installed versions:
 
 ```bash
 node --version
@@ -88,82 +98,132 @@ npm --version
 
 ### 📂 Open the Project
 
-From the project folder:
-
 ```bash
 cd D:\gaming-website
 ```
 
-If the project is opened in Visual Studio Code, the integrated terminal should open directly in the project directory.
+The project can also be opened directly through Visual Studio Code.
 
-### 🔧 Installation
+### 📦 Install Dependencies
 
-Install the exact dependency versions recorded in `package-lock.json`:
+Install the exact dependency versions in `package-lock.json`:
 
 ```bash
 npm ci
 ```
 
-Use `npm install` instead when adding or updating dependencies:
+Use `npm install` instead when adding or updating packages:
 
 ```bash
 npm install
 ```
 
-### 🌐 Run Locally
-
-Start the Vite development server:
+### ▶️ Run the Development Server
 
 ```bash
 npm run dev
 ```
 
-Vite will print a local address in the terminal. Open that address in a browser, usually:
+Open the local URL printed by Vite, usually `http://localhost:5173`.
 
-```text
-http://localhost:5173
-```
+Vite automatically reloads the page whenever source files change. Press `Ctrl+C` to stop the server.
 
-The development server supports hot module replacement, so saved source changes appear in the browser automatically. Press `Ctrl+C` in the terminal to stop the server.
-
-If port `5173` is already in use, Vite will choose the next available port or accept an alternate port:
+To use another port:
 
 ```bash
 npm run dev -- --port 3000
 ```
 
-### ✅ Verify the Development Setup
+### 🏗️ Build for Production
 
-After opening the page, confirm that:
+```bash
+npm run build
+```
 
-- The navbar and logo are visible
-- The hero banner and character artwork load
-- The trending game cards are rendered
-- Recommended articles and the latest-news section display correctly
-- The footer appears at the bottom of the page
-- Browser developer tools show no missing asset or JavaScript errors
+The production files are generated in the `dist` directory.
 
-## 📜 Available Scripts
+### 👀 Preview the Production Build
 
-### 🧰 Development and Build Commands
+```bash
+npm run preview
+```
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Create a production build in `dist/` |
-| `npm run preview` | Preview the production build locally |
-| `npm run lint` | Run ESLint |
+### 🧹 Run Lint Checks
 
-### 🧪 Recommended Validation Flow
+```bash
+npm run lint
+```
 
-Before submitting or deploying changes, run the lint and production build commands:
+## 🖥️ Local Preview
+
+After starting the development server, open `http://localhost:5173` in a browser. Confirm that the navigation, hero artwork, trending cards, article grid, What's New cards, newsletter panel, and footer all render correctly.
+
+Before finishing changes, run:
 
 ```bash
 npm run lint
 npm run build
 ```
 
-If the lint command reports issues, fix the relevant JavaScript or JSX diagnostics before starting the preview server.
+## 🔗 Available Sections
+
+| Section | Component | Description |
+| :--- | :--- | :--- |
+| `Navigation` | `Navbar.jsx` | Logo, Explore, Release, search, Login, and Sign Up controls |
+| `Hero` | `Hero.jsx` | Gaming headline, cover background, character artwork, and CTA |
+| `Trending Games` | `TrendingGames.jsx` | Six game cards with follower counts |
+| `Recommended Articles` | `RecommendedArticles.jsx` | Featured and secondary gaming articles |
+| `What's New` | `WhatsNew.jsx` | News cards and newsletter subscription panel |
+| `Footer` | `Footer.jsx` | Closing message and project credit |
+
+## 🎨 Customization
+
+- Update theme colors and container settings in `tailwind.config.js`.
+- Configure CSS processing in `postcss.config.js`.
+- Replace game artwork in `src/assets/game/`.
+- Replace character artwork in `src/assets/characters/`.
+- Replace hero artwork in `src/assets/hero/`.
+- Update the logo in `src/assets/logo.png`.
+- Edit page sections in `src/components/`.
+- Change the component composition in `src/App.jsx`.
+- Change the browser title and favicon in `index.html`.
+
+## 🌐 Browser Support
+
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Safari
+- Other modern browsers with ES module support
+
+## 🔍 Troubleshooting
+
+### Dependencies Cannot Be Installed
+
+- Confirm that Node.js and npm are installed.
+- Run `npm ci` from the project directory.
+- Delete `node_modules/` and retry if a previous installation is damaged.
+
+### Port 5173 Is Already in Use
+
+```bash
+npm run dev -- --port 3000
+```
+
+### Images Do Not Load
+
+- Confirm that imported asset paths match the files in `src/assets/`.
+- Check capitalization in file and directory names.
+- Restart Vite after moving or renaming assets.
+
+### Build or Lint Errors
+
+Run each command separately to locate the issue:
+
+```bash
+npm run lint
+npm run build
+```
 
 ## 📁 Project Structure
 
@@ -177,7 +237,8 @@ gaming-website/
 │   ├── assets/
 │   │   ├── characters/
 │   │   ├── game/
-│   │   └── hero/
+│   │   ├── hero/
+│   │   └── logo.png
 │   ├── components/
 │   │   ├── Footer/
 │   │   ├── Hero/
@@ -188,100 +249,48 @@ gaming-website/
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
+├── index.html
 ├── package.json
+├── package-lock.json
+├── tailwind.config.js
+├── postcss.config.js
 ├── vite.config.js
 └── README.md
 ```
 
-## 🎨 Customization
+## 🗺️ Roadmap
 
-- Update theme settings and content paths in `tailwind.config.js`.
-- Configure PostCSS processing in `postcss.config.js`.
-- Replace images in `src/assets/` or `public/`.
-- Edit page sections in `src/components/`.
-- Update the app composition in `src/App.jsx`.
-- Change the browser title and favicon in `index.html`.
+| Status | Planned Enhancement |
+| :---: | :--- |
+| 🟢 | Connect navigation links to real page destinations |
+| 🟢 | Replace placeholder game and article copy with production content |
+| 🟡 | Implement working game search and filtering |
+| 🟡 | Connect login and sign-up actions to authentication |
+| 🟡 | Store newsletter submissions through a backend service |
+| 🔵 | Fetch games and articles from an API or CMS |
+| 🔵 | Add automated component and end-to-end tests |
 
-## 🏗️ Production Build
+<div align="center">
 
-Create an optimized production bundle:
+**🟢 Ready to build • 🟡 In exploration • 🔵 Planned for the future**
 
-```bash
-npm run build
-```
+</div>
 
-The generated output is written to the `dist/` directory. Preview the built version locally:
+## 📝 Development Notes
 
-```bash
-npm run preview
-```
+> A lightweight, component-driven landing page built to stay simple, responsive, and easy to extend.
 
-## 🌍 Browser Support
+| Area | Implementation |
+| :--- | :--- |
+| 🎮 **Content** | Game cards and news content live in React component data arrays |
+| 🎨 **Design System** | Tailwind CSS defines layouts, gradients, breakpoints, and typography |
+| 🖼️ **Assets** | Images and character artwork are stored locally |
+| 📱 **Responsive Layout** | Tailwind breakpoints reorganize content across screen sizes |
+| 🧩 **Architecture** | Major page areas are separated into reusable components |
+| 🔌 **Integration** | The current page is fully front-end with no backend or external API |
 
-- Google Chrome
-- Microsoft Edge
-- Mozilla Firefox
-- Safari
-- Other modern browsers with current ES module and CSS support
+<div align="center">
 
-The project does not include a legacy browser polyfill configuration.
+**Fast ⚡ • Modular 🧩 • Responsive 📱 • Easy to customize 🎨**
 
-## 🔍 Troubleshooting
-
-### Dependencies Cannot Be Installed
-
-- Confirm that Node.js and npm are installed.
-- Delete `node_modules/` and run `npm ci` again.
-- Check that the terminal is located in `D:\gaming-website`.
-
-### Port 5173 Is Unavailable
-
-Start Vite with a custom port:
-
-```bash
-npm run dev -- --port 3000
-```
-
-### Images or Fonts Do Not Load
-
-- Confirm that asset names match their imported paths exactly.
-- On Windows, check capitalization in file names because production systems may be case-sensitive.
-- Restart the development server after moving or renaming assets.
-
-### ESLint or Build Errors
-
-Run the commands individually to isolate the issue:
-
-```bash
-npm run lint
-npm run build
-```
-
-Review the terminal output for the affected file and line number.
-
-## 📌 Project Status
-
-This repository contains a frontend-only UI prototype. It does not currently include a REST API, database, authentication provider, persistent newsletter storage, search indexing, or dynamic game-content management.
-
-The current controls are intended to demonstrate the user interface and layout. Real submissions and account actions require additional application logic and backend integrations.
-
-## 💡 Future Improvements
-
-- Connect navigation and cards to real routes
-- Add functional game search and filtering
-- Add authentication and user profiles
-- Fetch games and articles from an API or CMS
-- Persist newsletter subscriptions in a database
-- Add loading, empty, and error states
-- Add automated component and end-to-end tests
-- Improve keyboard navigation and screen-reader support
-- Add dark or light theme options
-- Deploy the production build to a static hosting service
-
-## 🤝 Contributing
-
-1. Create a branch for the change.
-2. Keep component and asset changes organized.
-3. Follow the existing React and Tailwind CSS patterns.
-4. Run `npm run lint` and `npm run build`.
-5. Review the page at mobile and desktop sizes before opening a pull request.
+</div>
