@@ -1,6 +1,6 @@
-# Gaming Website
+# 🎮 Gaming Website
 
-## Summary
+## 📋 Summary
 
 Gaming Website is a responsive, frontend-only gaming discovery and news landing page built with React, Vite, Tailwind CSS, and React Icons. It presents a polished dark-blue gaming interface designed around browsing popular games, discovering featured articles, and catching up on recent releases.
 
@@ -10,7 +10,7 @@ The project is primarily a static UI implementation. Navigation links, search, a
 
 ![Gaming Website preview](./public/Hero.png)
 
-## Page Overview
+## 🧩 Page Overview
 
 | Section | Component | Purpose |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ The project is primarily a static UI implementation. Navigation links, search, a
 | What's New | `WhatsNew` | Lists recent game news cards with platform indicators and a newsletter panel |
 | Footer | `Footer` | Shows the closing call-to-action and project credit |
 
-## What the Interface Demonstrates
+## ✨ What the Interface Demonstrates
 
 - Responsive layout changes across mobile and desktop breakpoints
 - Component-based JSX structure with data-driven game cards
@@ -31,7 +31,7 @@ The project is primarily a static UI implementation. Navigation links, search, a
 - Icon usage through `react-icons`
 - Static newsletter, search, login, sign-up, and "View All" UI patterns
 
-## Features
+## 🚀 Features
 
 - Responsive navigation with search, login, and sign-up controls
 - Promotional hero banner with a game-character artwork
@@ -42,7 +42,7 @@ The project is primarily a static UI implementation. Navigation links, search, a
 - Tailwind CSS utility-based styling
 - Built with reusable React components
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - React 18
 - Vite
@@ -52,20 +52,20 @@ The project is primarily a static UI implementation. Navigation links, search, a
 - React Icons
 - JavaScript and JSX
 
-## Getting Started
+## ▶️ Getting Started
 
-### Prerequisites
+### 📦 Prerequisites
 
 - Node.js 18 or newer
 - npm
 
-### Installation
+### 🔧 Installation
 
 ```bash
 npm install
 ```
 
-### Run Locally
+### 🌐 Run Locally
 
 ```bash
 npm run dev
@@ -73,7 +73,7 @@ npm run dev
 
 Open the local URL shown in the terminal, usually `http://localhost:5173`.
 
-## Available Scripts
+## 📜 Available Scripts
 
 | Command | Description |
 | --- | --- |
@@ -82,7 +82,7 @@ Open the local URL shown in the terminal, usually `http://localhost:5173`.
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run ESLint |
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 gaming-website/
@@ -110,14 +110,14 @@ gaming-website/
 └── README.md
 ```
 
-## Customization
+## 🎨 Customization
 
 - Update colors and Tailwind settings in `tailwind.config.js`, if added.
 - Replace images in `src/assets/` or `public/`.
 - Edit page sections in `src/components/`.
 - Update the app composition in `src/App.jsx`.
 
-## Production Build
+## 🏗️ Production Build
 
 ```bash
 npm run build
