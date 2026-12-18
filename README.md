@@ -1,5 +1,23 @@
 # 🎮 Gaming Website
 
+## 📑 Table of Contents
+
+- [Summary](#-summary)
+- [Page Overview](#-page-overview)
+- [What the Interface Demonstrates](#-what-the-interface-demonstrates)
+- [Features](#-features)
+- [Tech Stack](#️-tech-stack)
+- [Getting Started](#️-getting-started)
+- [Available Scripts](#-available-scripts)
+- [Project Structure](#-project-structure)
+- [Customization](#-customization)
+- [Production Build](#️-production-build)
+- [Browser Support](#-browser-support)
+- [Troubleshooting](#-troubleshooting)
+- [Project Status](#-project-status)
+- [Future Improvements](#-future-improvements)
+- [Contributing](#-contributing)
+
 ## 📋 Summary
 
 Gaming Website is a responsive, frontend-only gaming discovery and news landing page built with React, Vite, Tailwind CSS, and React Icons. It presents a polished dark-blue gaming interface designed around browsing popular games, discovering featured articles, and catching up on recent releases.
@@ -127,12 +145,25 @@ After opening the page, confirm that:
 
 ## 📜 Available Scripts
 
+### 🧰 Development and Build Commands
+
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Start the Vite development server |
 | `npm run build` | Create a production build in `dist/` |
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run ESLint |
+
+### 🧪 Recommended Validation Flow
+
+Before submitting or deploying changes, run the lint and production build commands:
+
+```bash
+npm run lint
+npm run build
+```
+
+If the lint command reports issues, fix the relevant JavaScript or JSX diagnostics before starting the preview server.
 
 ## 📁 Project Structure
 
@@ -164,14 +195,93 @@ gaming-website/
 
 ## 🎨 Customization
 
-- Update colors and Tailwind settings in `tailwind.config.js`, if added.
+- Update theme settings and content paths in `tailwind.config.js`.
+- Configure PostCSS processing in `postcss.config.js`.
 - Replace images in `src/assets/` or `public/`.
 - Edit page sections in `src/components/`.
 - Update the app composition in `src/App.jsx`.
+- Change the browser title and favicon in `index.html`.
 
 ## 🏗️ Production Build
 
+Create an optimized production bundle:
+
 ```bash
 npm run build
+```
+
+The generated output is written to the `dist/` directory. Preview the built version locally:
+
+```bash
 npm run preview
 ```
+
+## 🌍 Browser Support
+
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Safari
+- Other modern browsers with current ES module and CSS support
+
+The project does not include a legacy browser polyfill configuration.
+
+## 🔍 Troubleshooting
+
+### Dependencies Cannot Be Installed
+
+- Confirm that Node.js and npm are installed.
+- Delete `node_modules/` and run `npm ci` again.
+- Check that the terminal is located in `D:\gaming-website`.
+
+### Port 5173 Is Unavailable
+
+Start Vite with a custom port:
+
+```bash
+npm run dev -- --port 3000
+```
+
+### Images or Fonts Do Not Load
+
+- Confirm that asset names match their imported paths exactly.
+- On Windows, check capitalization in file names because production systems may be case-sensitive.
+- Restart the development server after moving or renaming assets.
+
+### ESLint or Build Errors
+
+Run the commands individually to isolate the issue:
+
+```bash
+npm run lint
+npm run build
+```
+
+Review the terminal output for the affected file and line number.
+
+## 📌 Project Status
+
+This repository contains a frontend-only UI prototype. It does not currently include a REST API, database, authentication provider, persistent newsletter storage, search indexing, or dynamic game-content management.
+
+The current controls are intended to demonstrate the user interface and layout. Real submissions and account actions require additional application logic and backend integrations.
+
+## 💡 Future Improvements
+
+- Connect navigation and cards to real routes
+- Add functional game search and filtering
+- Add authentication and user profiles
+- Fetch games and articles from an API or CMS
+- Persist newsletter subscriptions in a database
+- Add loading, empty, and error states
+- Add automated component and end-to-end tests
+- Improve keyboard navigation and screen-reader support
+- Add dark or light theme options
+- Deploy the production build to a static hosting service
+
+## 🤝 Contributing
+
+1. Create a branch for the change.
+2. Keep component and asset changes organized.
+3. Follow the existing React and Tailwind CSS patterns.
+4. Run `npm run lint` and `npm run build`.
+5. Review the page at mobile and desktop sizes before opening a pull request.
